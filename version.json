@@ -1,17 +1,17 @@
 {
-  "version": "1.306.0",
-  "versionCode": 342,
-  "title": "Kirito v1.306.0",
-  "notes": "全局弹窗主题统一 M3 DayNight：聚搜页4处原生AlertDialog换M3，网盘页13处M3弹窗+BottomSheet补统一主题，我的页/搜索源页各1处。共20处全部指定Theme_LightBrowser_Dialog/BottomSheet(均为Material3.DayNight，色槽day/night双套)，深浅色自动跟随无紫调白底",
+  "version": "1.307.0",
+  "versionCode": 343,
+  "title": "Kirito v1.307.0",
+  "notes": "设置项辅助说明小字改为方案A：字号12sp→11sp，颜色从近黑/近白改为中灰(日间#757575/夜间#9E9E9E)，让说明退到标题之后、主次层级更清晰，夜间柔灰不刺眼",
   "size": 5715280,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.306.0/apks/Kirito-v1.306.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.307.0/apks/Kirito-v1.307.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.306.0/apks/Kirito-v1.306.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.306.0/apks/Kirito-v1.306.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.306.0/apks/Kirito-v1.306.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.306.0/apks/Kirito-v1.306.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.306.0/apks/Kirito-v1.306.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.306.0/Kirito-v1.306.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.307.0/apks/Kirito-v1.307.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.307.0/apks/Kirito-v1.307.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.307.0/apks/Kirito-v1.307.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.307.0/apks/Kirito-v1.307.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.307.0/apks/Kirito-v1.307.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.307.0/Kirito-v1.307.0-release.apk"
   ],
-  "sha256": "bb63dd32042caa8dfa1f1f03a9951ac65a8076189b7f23ad9373545c36a9bad6"
+  "sha256": "5cb70f4a31f054d24a77a3f807ca711960553b0802d137cd03d1189c6f0e3e9c"
 }
