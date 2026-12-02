@@ -1,17 +1,17 @@
 {
-  "version": "1.309.0",
-  "versionCode": 345,
-  "title": "Kirito v1.309.0",
-  "notes": "外部跳转未安装应用时不再静默失败：弹统一M3 DayNight主题『应用未安装』提示框，有目标包名给『去应用商店』(market://details?id=包名)、有fallback给『打开网页』、都没有则Toast明确告知，夜间自动跟随",
+  "version": "1.310.0",
+  "versionCode": 346,
+  "title": "Kirito v1.310.0",
+  "notes": "下载前APK确认与安装包一键安装；外部跳转未安装应用引导网页商店落地页",
   "size": 5715280,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.309.0/apks/Kirito-v1.309.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.310.0/apks/Kirito-v1.310.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.309.0/apks/Kirito-v1.309.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.309.0/apks/Kirito-v1.309.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.309.0/apks/Kirito-v1.309.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.309.0/apks/Kirito-v1.309.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.309.0/apks/Kirito-v1.309.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.309.0/Kirito-v1.309.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.310.0/apks/Kirito-v1.310.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.310.0/apks/Kirito-v1.310.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.310.0/apks/Kirito-v1.310.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.310.0/apks/Kirito-v1.310.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.310.0/apks/Kirito-v1.310.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.310.0/Kirito-v1.310.0-release.apk"
   ],
-  "sha256": "16f19439ce32ee29ba78408ddfdd464b0b79400350e9ad75c865b4484bc960f6"
+  "sha256": "9c754aea00b94ffab7064dcff9ccd4352697db7d892153f08a317f587fc0e1ce"
 }
