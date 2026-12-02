@@ -1,17 +1,17 @@
 {
-  "version": "1.308.0",
-  "versionCode": 344,
-  "title": "Kirito v1.308.0",
-  "notes": "修复外部跳转确认的intent://跳转：允许后用Intent.parseUri解析intent://里的目标包名/scheme/extras，替代原ACTION_VIEW+toUri(会因找不到处理方抛异常、表现为点允许没反应)；目标应用未安装时用browser_fallback_url兜底，其余scheme保持原样",
+  "version": "1.309.0",
+  "versionCode": 345,
+  "title": "Kirito v1.309.0",
+  "notes": "外部跳转未安装应用时不再静默失败：弹统一M3 DayNight主题『应用未安装』提示框，有目标包名给『去应用商店』(market://details?id=包名)、有fallback给『打开网页』、都没有则Toast明确告知，夜间自动跟随",
   "size": 5715280,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.308.0/apks/Kirito-v1.308.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.309.0/apks/Kirito-v1.309.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.308.0/apks/Kirito-v1.308.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.308.0/apks/Kirito-v1.308.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.308.0/apks/Kirito-v1.308.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.308.0/apks/Kirito-v1.308.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.308.0/apks/Kirito-v1.308.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.308.0/Kirito-v1.308.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.309.0/apks/Kirito-v1.309.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.309.0/apks/Kirito-v1.309.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.309.0/apks/Kirito-v1.309.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.309.0/apks/Kirito-v1.309.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.309.0/apks/Kirito-v1.309.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.309.0/Kirito-v1.309.0-release.apk"
   ],
-  "sha256": "72d83455a0df0145332b81e9228e9e0f64d61b6816c6abc5a986a53addcb9298"
+  "sha256": "16f19439ce32ee29ba78408ddfdd464b0b79400350e9ad75c865b4484bc960f6"
 }
