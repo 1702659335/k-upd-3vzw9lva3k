@@ -1,17 +1,17 @@
 {
-  "version": "1.310.0",
-  "versionCode": 346,
-  "title": "Kirito v1.310.0",
-  "notes": "下载前APK确认与安装包一键安装；外部跳转未安装应用引导网页商店落地页",
-  "size": 5715280,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.310.0/apks/Kirito-v1.310.0-release.apk",
+  "version": "1.311.0",
+  "versionCode": 347,
+  "title": "Kirito v1.311.0",
+  "notes": "应用图标换成两张女生头像：图二温柔设为默认，图一傲娇可切换；移除全部旧男生图标",
+  "size": 5570726,
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.311.0/apks/Kirito-v1.311.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.310.0/apks/Kirito-v1.310.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.310.0/apks/Kirito-v1.310.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.310.0/apks/Kirito-v1.310.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.310.0/apks/Kirito-v1.310.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.310.0/apks/Kirito-v1.310.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.310.0/Kirito-v1.310.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.311.0/apks/Kirito-v1.311.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.311.0/apks/Kirito-v1.311.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.311.0/apks/Kirito-v1.311.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.311.0/apks/Kirito-v1.311.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.311.0/apks/Kirito-v1.311.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.311.0/Kirito-v1.311.0-release.apk"
   ],
-  "sha256": "9c754aea00b94ffab7064dcff9ccd4352697db7d892153f08a317f587fc0e1ce"
+  "sha256": "14f8d3fdb24f6fa3c3709f44856fb04f68bf92a59872492fe9cf9cb02f14e9fd"
 }
