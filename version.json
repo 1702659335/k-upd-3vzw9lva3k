@@ -1,17 +1,17 @@
 {
-  "version": "1.311.0",
-  "versionCode": 347,
-  "title": "Kirito v1.311.0",
-  "notes": "应用图标换成两张女生头像：图二温柔设为默认，图一傲娇可切换；移除全部旧男生图标",
+  "version": "1.312.0",
+  "versionCode": 348,
+  "title": "Kirito v1.312.0",
+  "notes": "页面缩放与自适应：过宽页面自动缩放到一屏，并解除站点缩放限制，默认全局生效",
   "size": 5570726,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.311.0/apks/Kirito-v1.311.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.312.0/apks/Kirito-v1.312.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.311.0/apks/Kirito-v1.311.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.311.0/apks/Kirito-v1.311.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.311.0/apks/Kirito-v1.311.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.311.0/apks/Kirito-v1.311.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.311.0/apks/Kirito-v1.311.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.311.0/Kirito-v1.311.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.312.0/apks/Kirito-v1.312.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.312.0/apks/Kirito-v1.312.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.312.0/apks/Kirito-v1.312.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.312.0/apks/Kirito-v1.312.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.312.0/apks/Kirito-v1.312.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.312.0/Kirito-v1.312.0-release.apk"
   ],
-  "sha256": "14f8d3fdb24f6fa3c3709f44856fb04f68bf92a59872492fe9cf9cb02f14e9fd"
+  "sha256": "7636d2ff87b36afd44ef042cddefc0c8ddb900aed41d0c30ca02f399146474d5"
 }
