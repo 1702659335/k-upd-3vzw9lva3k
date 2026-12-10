@@ -1,17 +1,17 @@
 {
-  "version": "1.312.0",
-  "versionCode": 348,
-  "title": "Kirito v1.312.0",
-  "notes": "页面缩放与自适应：过宽页面自动缩放到一屏，并解除站点缩放限制，默认全局生效",
+  "version": "1.314.0",
+  "versionCode": 350,
+  "title": "Kirito v1.314.0",
+  "notes": "回退到纯净稳定版（移除玻璃测试改动），修复测试版无法覆盖安装的问题",
   "size": 5570726,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.312.0/apks/Kirito-v1.312.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.314.0/apks/Kirito-v1.314.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.312.0/apks/Kirito-v1.312.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.312.0/apks/Kirito-v1.312.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.312.0/apks/Kirito-v1.312.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.312.0/apks/Kirito-v1.312.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.312.0/apks/Kirito-v1.312.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.312.0/Kirito-v1.312.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.314.0/apks/Kirito-v1.314.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.314.0/apks/Kirito-v1.314.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.314.0/apks/Kirito-v1.314.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.314.0/apks/Kirito-v1.314.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.314.0/apks/Kirito-v1.314.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.314.0/Kirito-v1.314.0-release.apk"
   ],
-  "sha256": "7636d2ff87b36afd44ef042cddefc0c8ddb900aed41d0c30ca02f399146474d5"
+  "sha256": "d1f903fd8c8975c337756df1a3b213d5841f536664189d18871c439518bc13b2"
 }
