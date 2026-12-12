@@ -1,17 +1,17 @@
 {
-  "version": "1.315.0",
-  "versionCode": 351,
-  "title": "Kirito v1.315.0",
-  "notes": "下载管理：所有文件新增统一长按菜单（用其他应用打开/重命名/在文件夹中找到/查看详情/分享/复制文件名）；修复 mp3 点击打不开（补包可见性声明）",
+  "version": "1.316.0",
+  "versionCode": 352,
+  "title": "Kirito v1.316.0",
+  "notes": "修复下载文件名显示不全、长按菜单图标日夜配色异常、系统下载项重命名失败",
   "size": 5574822,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.315.0/apks/Kirito-v1.315.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.316.0/apks/Kirito-v1.316.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.315.0/apks/Kirito-v1.315.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.315.0/apks/Kirito-v1.315.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.315.0/apks/Kirito-v1.315.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.315.0/apks/Kirito-v1.315.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.315.0/apks/Kirito-v1.315.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.315.0/Kirito-v1.315.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.316.0/apks/Kirito-v1.316.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.316.0/apks/Kirito-v1.316.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.316.0/apks/Kirito-v1.316.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.316.0/apks/Kirito-v1.316.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.316.0/apks/Kirito-v1.316.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.316.0/Kirito-v1.316.0-release.apk"
   ],
-  "sha256": "f2405aaec6bed8e04786d0e84c473cc4899fa9cf8a9062ad43d0ef67cf581ece"
+  "sha256": "d377e655745c32e683b2e455f392fef35d4f25566afc0be0660cd71e790a43ed"
 }
