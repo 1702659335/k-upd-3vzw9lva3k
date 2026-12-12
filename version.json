@@ -1,17 +1,17 @@
 {
-  "version": "1.314.0",
-  "versionCode": 350,
-  "title": "Kirito v1.314.0",
-  "notes": "回退到纯净稳定版（移除玻璃测试改动），修复测试版无法覆盖安装的问题",
-  "size": 5570726,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.314.0/apks/Kirito-v1.314.0-release.apk",
+  "version": "1.315.0",
+  "versionCode": 351,
+  "title": "Kirito v1.315.0",
+  "notes": "下载管理：所有文件新增统一长按菜单（用其他应用打开/重命名/在文件夹中找到/查看详情/分享/复制文件名）；修复 mp3 点击打不开（补包可见性声明）",
+  "size": 5574822,
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.315.0/apks/Kirito-v1.315.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.314.0/apks/Kirito-v1.314.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.314.0/apks/Kirito-v1.314.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.314.0/apks/Kirito-v1.314.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.314.0/apks/Kirito-v1.314.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.314.0/apks/Kirito-v1.314.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.314.0/Kirito-v1.314.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.315.0/apks/Kirito-v1.315.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.315.0/apks/Kirito-v1.315.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.315.0/apks/Kirito-v1.315.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.315.0/apks/Kirito-v1.315.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.315.0/apks/Kirito-v1.315.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.315.0/Kirito-v1.315.0-release.apk"
   ],
-  "sha256": "d1f903fd8c8975c337756df1a3b213d5841f536664189d18871c439518bc13b2"
+  "sha256": "f2405aaec6bed8e04786d0e84c473cc4899fa9cf8a9062ad43d0ef67cf581ece"
 }
