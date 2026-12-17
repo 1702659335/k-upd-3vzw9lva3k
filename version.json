@@ -1,17 +1,17 @@
 {
-  "version": "1.316.0",
-  "versionCode": 352,
-  "title": "Kirito v1.316.0",
-  "notes": "修复下载文件名显示不全、长按菜单图标日夜配色异常、系统下载项重命名失败",
-  "size": 5574822,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.316.0/apks/Kirito-v1.316.0-release.apk",
+  "version": "1.317.0",
+  "versionCode": 353,
+  "title": "Kirito v1.317.0",
+  "notes": "优化下载全链路10项：APK安装权限引导与识别、通知ID去重、断点控制修复、目录统一、HLS速度采样、UI风格统一",
+  "size": 5578918,
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.317.0/apks/Kirito-v1.317.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.316.0/apks/Kirito-v1.316.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.316.0/apks/Kirito-v1.316.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.316.0/apks/Kirito-v1.316.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.316.0/apks/Kirito-v1.316.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.316.0/apks/Kirito-v1.316.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.316.0/Kirito-v1.316.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.317.0/apks/Kirito-v1.317.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.317.0/apks/Kirito-v1.317.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.317.0/apks/Kirito-v1.317.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.317.0/apks/Kirito-v1.317.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.317.0/apks/Kirito-v1.317.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.317.0/Kirito-v1.317.0-release.apk"
   ],
-  "sha256": "d377e655745c32e683b2e455f392fef35d4f25566afc0be0660cd71e790a43ed"
+  "sha256": "3185558d61dc38d750cd13db85d5d3dfa2e89ce00fcc2859ccf139e738b3330a"
 }
