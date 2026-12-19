@@ -1,17 +1,17 @@
 {
-  "version": "1.317.0",
-  "versionCode": 353,
-  "title": "Kirito v1.317.0",
-  "notes": "优化下载全链路10项：APK安装权限引导与识别、通知ID去重、断点控制修复、目录统一、HLS速度采样、UI风格统一",
-  "size": 5578918,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.317.0/apks/Kirito-v1.317.0-release.apk",
+  "version": "1.318.0",
+  "versionCode": 354,
+  "title": "Kirito v1.318.0",
+  "notes": "更换应用默认图标为蓝白制服女孩，自适应图标独立蓝色渐变背景，桌面图标全密度同步",
+  "size": 5599454,
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.318.0/apks/Kirito-v1.318.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.317.0/apks/Kirito-v1.317.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.317.0/apks/Kirito-v1.317.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.317.0/apks/Kirito-v1.317.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.317.0/apks/Kirito-v1.317.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.317.0/apks/Kirito-v1.317.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.317.0/Kirito-v1.317.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.318.0/apks/Kirito-v1.318.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.318.0/apks/Kirito-v1.318.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.318.0/apks/Kirito-v1.318.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.318.0/apks/Kirito-v1.318.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.318.0/apks/Kirito-v1.318.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.318.0/Kirito-v1.318.0-release.apk"
   ],
-  "sha256": "3185558d61dc38d750cd13db85d5d3dfa2e89ce00fcc2859ccf139e738b3330a"
+  "sha256": "4a14e3ee617a2c4ab81a72f50ad0a4dfe048bef0330b2ce20367b8384508be98"
 }
