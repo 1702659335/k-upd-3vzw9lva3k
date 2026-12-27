@@ -1,17 +1,17 @@
 {
-  "version": "1.318.0",
-  "versionCode": 354,
-  "title": "Kirito v1.318.0",
-  "notes": "更换应用默认图标为蓝白制服女孩，自适应图标独立蓝色渐变背景，桌面图标全密度同步",
+  "version": "1.319.0",
+  "versionCode": 355,
+  "title": "Kirito v1.319.0",
+  "notes": "下载前确认改为浏览器应用内M3弹窗，确认后才启动下载服务，后台保留通知兜底",
   "size": 5599454,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.318.0/apks/Kirito-v1.318.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.319.0/apks/Kirito-v1.319.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.318.0/apks/Kirito-v1.318.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.318.0/apks/Kirito-v1.318.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.318.0/apks/Kirito-v1.318.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.318.0/apks/Kirito-v1.318.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.318.0/apks/Kirito-v1.318.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.318.0/Kirito-v1.318.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.319.0/apks/Kirito-v1.319.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.319.0/apks/Kirito-v1.319.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.319.0/apks/Kirito-v1.319.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.319.0/apks/Kirito-v1.319.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.319.0/apks/Kirito-v1.319.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.319.0/Kirito-v1.319.0-release.apk"
   ],
-  "sha256": "4a14e3ee617a2c4ab81a72f50ad0a4dfe048bef0330b2ce20367b8384508be98"
+  "sha256": "2f2acedde0a1b553fba66068e3758fad52f426bcd2eb6cbef8fca2c736feed74"
 }
