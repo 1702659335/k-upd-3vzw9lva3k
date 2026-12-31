@@ -1,17 +1,17 @@
 {
-  "version": "1.319.0",
-  "versionCode": 355,
-  "title": "Kirito v1.319.0",
-  "notes": "下载前确认改为浏览器应用内M3弹窗，确认后才启动下载服务，后台保留通知兜底",
+  "version": "1.320.0",
+  "versionCode": 356,
+  "title": "Kirito v1.320.0",
+  "notes": "加密书签仅解锁后可被搜索；排序模式不改写默认排序，新书签保持置顶",
   "size": 5599454,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.319.0/apks/Kirito-v1.319.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.320.0/apks/Kirito-v1.320.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.319.0/apks/Kirito-v1.319.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.319.0/apks/Kirito-v1.319.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.319.0/apks/Kirito-v1.319.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.319.0/apks/Kirito-v1.319.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.319.0/apks/Kirito-v1.319.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.319.0/Kirito-v1.319.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.320.0/apks/Kirito-v1.320.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.320.0/apks/Kirito-v1.320.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.320.0/apks/Kirito-v1.320.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.320.0/apks/Kirito-v1.320.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.320.0/apks/Kirito-v1.320.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.320.0/Kirito-v1.320.0-release.apk"
   ],
-  "sha256": "2f2acedde0a1b553fba66068e3758fad52f426bcd2eb6cbef8fca2c736feed74"
+  "sha256": "cea717504cd504a3197c4cacc19146eb8b0e27bddc911c2eeb86c6264215c2ff"
 }
