@@ -1,17 +1,17 @@
 {
-  "version": "1.321.0",
-  "versionCode": 357,
-  "title": "Kirito v1.321.0",
-  "notes": "排序按钮新增按添加时间/按名称/手动排序选项，手动排序基于当前可见顺序拖动且新书签置顶，统一 M3 弹窗风格",
+  "version": "1.322.0",
+  "versionCode": 358,
+  "title": "Kirito v1.322.0",
+  "notes": "修复按名称排序文件夹查询列名错误导致列表无法显示；手动排序兼容按名称排序；加密文件夹解锁后按名称排序按明文重排",
   "size": 5599454,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.321.0/apks/Kirito-v1.321.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.322.0/apks/Kirito-v1.322.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.321.0/apks/Kirito-v1.321.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.321.0/apks/Kirito-v1.321.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.321.0/apks/Kirito-v1.321.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.321.0/apks/Kirito-v1.321.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.321.0/apks/Kirito-v1.321.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.321.0/Kirito-v1.321.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.322.0/apks/Kirito-v1.322.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.322.0/apks/Kirito-v1.322.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.322.0/apks/Kirito-v1.322.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.322.0/apks/Kirito-v1.322.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.322.0/apks/Kirito-v1.322.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.322.0/Kirito-v1.322.0-release.apk"
   ],
-  "sha256": "d70e51a657219f629938bd0233a8a73297328a59b6f977f5e516ef5008d57731"
+  "sha256": "629ad4c274770792353ae7cab804e366f8c59ddcc937b1df36087ed1e3b6f057"
 }
