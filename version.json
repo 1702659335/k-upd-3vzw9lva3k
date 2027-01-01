@@ -1,17 +1,17 @@
 {
-  "version": "1.323.0",
-  "versionCode": 359,
-  "title": "Kirito v1.323.0",
-  "notes": "聚搜与我的文件夹在根目录所有排序方式下永久置顶，且手动排序不可拖动或被跨越",
+  "version": "1.324.0",
+  "versionCode": 360,
+  "title": "Kirito v1.324.0",
+  "notes": "书签记忆位置优化：点开书签钉锚点时重置偏移、空文件夹清理残留锚点、退后台补存锚点防进程被杀丢位置",
   "size": 5599454,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.323.0/apks/Kirito-v1.323.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.324.0/apks/Kirito-v1.324.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.323.0/apks/Kirito-v1.323.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.323.0/apks/Kirito-v1.323.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.323.0/apks/Kirito-v1.323.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.323.0/apks/Kirito-v1.323.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.323.0/apks/Kirito-v1.323.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.323.0/Kirito-v1.323.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.324.0/apks/Kirito-v1.324.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.324.0/apks/Kirito-v1.324.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.324.0/apks/Kirito-v1.324.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.324.0/apks/Kirito-v1.324.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.324.0/apks/Kirito-v1.324.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.324.0/Kirito-v1.324.0-release.apk"
   ],
-  "sha256": "755b416b33dd1e7552362db93f23c578829286feb905e26a119cab5f5f573bb4"
+  "sha256": "8e57cd6ba5643cfcf6e18e28a962c1e631feac707451991380420e5d4df17b39"
 }
