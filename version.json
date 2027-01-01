@@ -1,17 +1,17 @@
 {
-  "version": "1.322.0",
-  "versionCode": 358,
-  "title": "Kirito v1.322.0",
-  "notes": "修复按名称排序文件夹查询列名错误导致列表无法显示；手动排序兼容按名称排序；加密文件夹解锁后按名称排序按明文重排",
+  "version": "1.323.0",
+  "versionCode": 359,
+  "title": "Kirito v1.323.0",
+  "notes": "聚搜与我的文件夹在根目录所有排序方式下永久置顶，且手动排序不可拖动或被跨越",
   "size": 5599454,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.322.0/apks/Kirito-v1.322.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.323.0/apks/Kirito-v1.323.0-release.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.322.0/apks/Kirito-v1.322.0-release.apk",
-    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.322.0/apks/Kirito-v1.322.0-release.apk",
-    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.322.0/apks/Kirito-v1.322.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.322.0/apks/Kirito-v1.322.0-release.apk",
-    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.322.0/apks/Kirito-v1.322.0-release.apk",
-    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.322.0/Kirito-v1.322.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.323.0/apks/Kirito-v1.323.0-release.apk",
+    "https://fastly.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.323.0/apks/Kirito-v1.323.0-release.apk",
+    "https://gcore.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.323.0/apks/Kirito-v1.323.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/1702659335/k-upd-3vzw9lva3k@v1.323.0/apks/Kirito-v1.323.0-release.apk",
+    "https://raw.githubusercontent.com/1702659335/k-upd-3vzw9lva3k/v1.323.0/apks/Kirito-v1.323.0-release.apk",
+    "https://github.com/1702659335/k-upd-3vzw9lva3k/releases/download/v1.323.0/Kirito-v1.323.0-release.apk"
   ],
-  "sha256": "629ad4c274770792353ae7cab804e366f8c59ddcc937b1df36087ed1e3b6f057"
+  "sha256": "755b416b33dd1e7552362db93f23c578829286feb905e26a119cab5f5f573bb4"
 }
